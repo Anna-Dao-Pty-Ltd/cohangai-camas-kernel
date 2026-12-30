@@ -1090,7 +1090,7 @@ def _render_landing_foundation() -> str:
     <h1>Một người. Một AI. Một Solo Biz.</h1>
     <p class="sub" style="font-weight:700;font-size:23px;color:var(--ink)">Không còn bắt đầu lại từ đầu mỗi lần mở AI (ChatGPT, Claude, Gemini).</p>
     <p class="nots">Bạn không cần thêm người.<br>Bạn cần một hệ thống AI hiểu bạn, nhớ thay bạn và làm việc cùng bạn mỗi ngày.<br>Sau 7 ngày, bạn ngừng làm việc một mình.</p>
-    <a class="cta" href="https://app.breakout.live/thanh-toan.html?product=foundation&source=landing_hero">Đăng ký Foundation System 3 triệu</a>
+    <p style="padding:14px 16px;border:1px solid currentColor;border-radius:12px;font-size:16px;line-height:1.55">Hằng đang tạm ngừng nhận đăng ký mới cho khoá này. Bạn đã đăng ký rồi thì vẫn vào học bình thường.</p>
     <p class="cta-note">Lịch học Thứ Hai, Thứ Tư, Thứ Sáu từ 5h đến 6h30 sáng giờ Việt Nam. Chủ nhật từ 9h sáng đến 3h chiều giờ Việt Nam. Có video quay lại.</p>
   </div>
 </section>
@@ -1207,8 +1207,6 @@ def _render_landing_foundation() -> str:
       <p><strong>6. Hệ thống vận hành Solo Biz.</strong> Mục tiêu, KPI, cơ hội kinh doanh, sản phẩm, doanh thu, tất cả ở một cockpit. AI đọc dữ liệu và đề xuất hành động hàng ngày.</p>
     </div>
     <div class="pull">Sau 7 ngày bạn có phiên bản đầu tiên của hệ thống vận hành Solo Biz, đủ để dùng, thử, sửa và phát triển tiếp.</div>
-    <div class="center"><a class="cta" href="https://app.breakout.live/thanh-toan.html?product=foundation&source=landing_mid">Tôi muốn cài hệ điều hành Solo Biz</a>
-    </div>
   </div>
 </section>
 
@@ -1372,16 +1370,15 @@ def _render_landing_foundation() -> str:
   <div class="wrap center">
     <h2><strong>Breakout Challenge tìm ra ý tưởng.</strong><br><strong>Foundation System xây nền móng Solo Biz.</strong></h2>
     <p>Không phải bằng cách làm nhiều hơn.<br>Mà bằng cách có một hệ thống AI làm việc cùng bạn.</p>
-    <p class="big">Đợt này chỉ nhận 20 người.</p>
     <div class="gap"></div>
-    <a class="cta" href="https://app.breakout.live/thanh-toan.html?product=foundation&source=landing_bottom">Đăng ký, còn 20 suất</a>
-    
+    <p style="padding:14px 16px;border:1px solid currentColor;border-radius:12px;font-size:16px;line-height:1.55">Hằng đang tạm ngừng nhận đăng ký mới cho khoá này. Bạn đã đăng ký rồi thì vẫn vào học bình thường.</p>
+
   </div>
 </section>
 
 <!-- STICKY CTA -->
 <div class="sticky">
-  <a class="cta" href="https://app.breakout.live/thanh-toan.html?product=foundation&source=landing_sticky">Giữ chỗ Foundation System</a>
+  <span style="font-size:15px">Tạm ngừng nhận đăng ký mới</span>
 </div>
 
 </body>
